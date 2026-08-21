@@ -1,0 +1,24 @@
+{
+  "name": "nodejs-production-api",
+  "version": "1.2.0",
+  "description": "Production-ready Node.js REST API with structured logging, health checks, Docker support and full CI/CD",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "nodejs",
+    "rest-api",
+    "express",
+    "docker",
+    "cicd",
+    "devops"
+  ],
+  "author": "Christian Tibeng",
+  "license": "MIT"
+}
