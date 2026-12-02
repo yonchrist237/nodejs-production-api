@@ -9,7 +9,12 @@ app.use(express.json());
 app.use(logger.requestLogger);
 
 app.get("/health", (req, res) => {
-  res.json({ status: "ok", uptime_s: Math.round(process.uptime()), version: "1.2.0" });
+  res.json({
+    status: "ok",
+    service: "nodejs-production-api",
+    version: "1.2.0",
+    uptime_s: Math.round(process.uptime()),
+  });
 });
 
 app.get("/ready", (req, res) => {
