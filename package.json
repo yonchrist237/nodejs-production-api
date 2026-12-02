@@ -11,14 +11,10 @@
   "engines": {
     "node": ">=20"
   },
-  "keywords": [
-    "nodejs",
-    "rest-api",
-    "express",
-    "docker",
-    "cicd",
-    "devops"
-  ],
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "keywords": ["nodejs", "rest-api", "express", "docker", "cicd", "devops"],
   "author": "Christian Tibeng",
   "license": "MIT"
 }
